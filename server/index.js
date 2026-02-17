@@ -13,8 +13,8 @@ const PORT = process.env.PORT || 5000;
 // CAUTION: Ensure GEMINI_API_KEY is set in .env
 const genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY);
 // Use a specific version if the alias is not found
-const model = genAI.getGenerativeModel({ model: "gemini-2.5-flash-lite" });
-// gemini-2.0-flash
+const model = genAI.getGenerativeModel({ model: "gemini-3-flash-preview" });
+// gemini-2.5-flash-lite
 // gemini-3-flash-preview
 
 app.use(cors());
