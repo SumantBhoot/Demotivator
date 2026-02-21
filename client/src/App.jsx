@@ -4,7 +4,9 @@ import FeelingForm from './components/FeelingForm'
 import PosterDisplay from './components/PosterDisplay'
 import FeelingService from './services/FeelingService'
 import RotatePrompt from './components/RotatePrompt'
+import DarkSpinner from './components/DarkSpinner'
 import './App.css'
+import './Spinner.css'
 
 function App() {
   const [loading, setLoading] = useState(false)
@@ -57,6 +59,11 @@ function App() {
         <Header />
         <FeelingForm onSubmit={handleFeelingSubmit} loading={loading} />
       </div>
+
+      {/* Loading Spinner - shows when processing */}
+      {mode === 'processing' && (
+        <DarkSpinner />
+      )}
 
       {/* Poster Display - fades in when mode is poster */}
       {mode === 'poster' && (
