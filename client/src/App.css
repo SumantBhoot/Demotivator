@@ -38,9 +38,10 @@ body {
   flex-direction: column;
   gap: 1.5rem;
   max-width: 500px;
-  width: 90%;
+  width: 75%;
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
   backdrop-filter: blur(5px);
+  translate: 0 -10%;
 }
 
 h1 {
@@ -90,7 +91,6 @@ textarea::-webkit-scrollbar-thumb {
 textarea::-webkit-scrollbar-thumb:hover {
   background: #444;
 }
-
 
 button {
   width: 100%;
@@ -162,7 +162,7 @@ button:disabled {
 
 .poster-frame {
   position: relative;
-  width: 80%;
+  width: 90%;
   max-width: 800px;
   background-color: #000;
   box-sizing: border-box;
@@ -182,12 +182,6 @@ button:disabled {
   background-position: center;
   border: 1px solid #333;
   margin-bottom: 2rem;
-}
-
-@media (max-width: 480px) {
-  .poster-image-area {
-     background-image: url('/snow-bg-portrait.webp');
-  }
 }
 
 .poster-text-area {
@@ -218,6 +212,25 @@ button:disabled {
   margin-top: 2rem;
   display: flex;
   gap: 1rem;
+}
+
+@media (max-width: 480px) {
+  .poster-image-area {
+     background-image: url('/snow-bg-portrait.webp');
+  }
+
+  .poster-title {
+    font-size: 2.1rem;
+  }
+
+  .poster-quote {
+    font-size: 1.2rem;
+  }
+
+  .poster-controls {
+    margin-top: 1rem;
+    margin-bottom: 5vh;
+  }
 }
 
 .control-btn {
